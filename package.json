@@ -1,0 +1,20 @@
+{
+  "name": "ai-commit",
+  "version": "1.0.0",
+  "description": "AI Commit Message Generator CLI",
+  "type": "module",
+  "bin": {
+    "ai-commit": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": ["ai", "commit", "cli"],
+  "author": "your-name",
+  "license": "ISC",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "dotenv": "^17.4.0",
+    "openai": "^6.33.0"
+  }
+}
